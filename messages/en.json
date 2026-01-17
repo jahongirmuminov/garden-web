@@ -1,0 +1,82 @@
+{
+  "Navbar": {
+    "home": "Home",
+    "about": "About Us",
+    "plants": "Plants",
+    "contact": "Contact",
+    "call": "Call Us"
+  },
+  "Hero": {
+    "book": "Book Now",
+    "watch": "Watch Video",
+    "slide1_title": "Nature's Beauty Delivered to You",
+    "slide1_subtitle": "Nature's beauty is just a click away with our vibrant and sustainable plants. We effortlessly elevate your home with the perfect touch of greenery.",
+    "slide2_title": "Freshness You Can Feel",
+    "slide2_subtitle": "Experience the calming effect of fresh plants in your living space. Hand-picked and delivered with care.",
+    "slide3_title": "Green Thinking, Better Living",
+    "slide3_subtitle": "Transform your home into a sanctuary with our curated selection of indoor and outdoor plants."
+  },
+  "Services": {
+    "title": "We Help Choose The Most Suitable Plants For You",
+    "desc_1": "Our selection includes a wide variety of flowers, from classic roses to exotic orchids, as well as lush green plants to breathe life into your home.",
+    "item_1_title": "Indoor Plants",
+    "item_1_desc": "Bring the beauty of nature into your home with our wide selection of indoor plants.",
+    "item_2_title": "Outdoor Plants",
+    "item_2_desc": "Transform your garden or patio into a lush oasis with our stunning outdoor plants.",
+    "item_3_title": "Plants Pots",
+    "item_3_desc": "Add a touch of style to your plants with our collection of varied and unique pots."
+  },
+  "ProductList": {
+    "title": "What We Offer To You",
+    "buy": "Buy Now",
+    "prod_1": "Cactus Plant",
+    "prod_2": "Succulent",
+    "prod_3": "Aloe Vera",
+    "prod_4": "Fern",
+    "prod_5": "Snake Plant",
+    "prod_6": "Rubber Plant",
+    "prod_7": "Peace Lily",
+    "prod_8": "Monstera"
+  },
+  "Features": {
+    "quality_title": "Quality Product",
+    "quality_desc": "Our flowers are of the highest quality, carefully selected and sourced from reputable.",
+    "care_title": "Always Fresh",
+    "care_desc": "Our flowers are always fresh, handpicked and delivered promptly for maximum longevity and enjoyment.",
+    "delivery_title": "Work Smart",
+    "delivery_desc": "We work smart, using innovative techniques and technology to streamline our processes.",
+    "service_title": "Excellent Service",
+    "service_desc": "We pride ourselves on providing excellent service, going above and beyond to meet our customers' needs."
+  },
+  "Gallery": {
+    "title": "Our Gallery View"
+  },
+  "Testimonials": {
+    "title": "What Do They Say About Us",
+    "test_1": "Highly recommend this website for quality flowers and plants. Great prices, timely delivery and excellent customer service.",
+    "test_2": "Great service, beautiful flowers, timely delivery. Highly recommend.",
+    "test_3": "I am very happy with my purchase from this website, the plants were healthy and arrived on time."
+  },
+  "Newsletter": {
+    "title": "Enter Your Email Address For Our Mailing Promo Or Other Interesting Things",
+    "placeholder": "Enter your email",
+    "submit": "Submit"
+  },
+  "Blog": {
+    "title": "Interesting Blog To Read",
+    "read_more": "Read More",
+    "blog_1_title": "More productivity with an atmosphere of greenery.",
+    "blog_1_excerpt": "An atmosphere of greenery can increase productivity in the workplace. Studies show that plants...",
+    "blog_2_title": "The benefits of plants in your room.",
+    "blog_2_excerpt": "Plants can improve air quality and reduce stress levels. Here are some of the best plants for...",
+    "blog_3_title": "Hobbyist advice for beginners.",
+    "blog_3_excerpt": "Getting started with gardening can be overwhelming. Here are some tips to help you get started..."
+  },
+  "Footer": {
+    "desc": "We help you find your dream plant for your home decoration with our social media and others.",
+    "about": "About",
+    "company": "Company",
+    "support": "Support",
+    "rights": "© 2026 PlanT. All rights reserved."
+  }
+}

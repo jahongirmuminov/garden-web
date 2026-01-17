@@ -1,0 +1,82 @@
+{
+  "Navbar": {
+    "home": "Bosh sahifa",
+    "about": "Biz haqimizda",
+    "plants": "O'simliklar",
+    "contact": "Aloqa",
+    "call": "Qo'ng'iroq qiling"
+  },
+  "Hero": {
+    "book": "Buyurtma berish",
+    "watch": "Videoni ko'rish",
+    "slide1_title": "Tabiat go'zalligi sizga yetkazib beriladi",
+    "slide1_subtitle": "Tabiat go'zalligi bizning yorqin va barqaror o'simliklarimiz bilan bir tugma bosish masofasida. Biz uyingizni ko'kalamzorlashtirish bilan osonlikcha bezatamiz.",
+    "slide2_title": "Siz his qilishingiz mumkin bo'lgan tazelik",
+    "slide2_subtitle": "O'z yashash makoningizda jonli o'simliklarning tinchlantiruvchi ta'sirini his eting. Qo'lda saralangan va g'amxo'rlik bilan yetkazib berilgan.",
+    "slide3_title": "Yashil fikrlash, yaxshi hayot",
+    "slide3_subtitle": "Uyingizni bizning ichki va tashqi o'simliklar tanlovimiz bilan muqaddas maskanga aylantiring."
+  },
+  "Services": {
+    "title": "Siz uchun eng mos o'simliklarni tanlashda yordam beramiz",
+    "desc_1": "Bizning tanlovimiz klassik atirgullardan tortib ekzotik orxideyalargacha bo'lgan turli xil gullarni, shuningdek, uyingizga hayot bag'ishlash uchun yam-yashil o'simliklarni o'z ichiga oladi.",
+    "item_1_title": "Xona o'simliklari",
+    "item_1_desc": "Keng tanlovdagi xona o'simliklarimiz bilan tabiat go'zalligini uyingizga olib keling.",
+    "item_2_title": "Tashqi o'simliklar",
+    "item_2_desc": "Bog'ingizni yoki hovlingizni bizning ajoyib tashqi o'simliklarimiz bilan yam-yashil vohaga aylantiring.",
+    "item_3_title": "O'simlik tuvaklari",
+    "item_3_desc": "Turli xil va noyob tuvaklar to'plamimiz bilan o'simliklaringizga uslub qo'shing."
+  },
+  "ProductList": {
+    "title": "Biz sizga nima taklif qilamiz",
+    "buy": "Sotib olish",
+    "prod_1": "Kaktus",
+    "prod_2": "Sukkulent",
+    "prod_3": "Aloe Vera",
+    "prod_4": "Paporotnik",
+    "prod_5": "Ilon o'simligi",
+    "prod_6": "Kauchuk daraxti",
+    "prod_7": "Tinchlik nilufari",
+    "prod_8": "Monstera"
+  },
+  "Features": {
+    "quality_title": "Sifatli mahsulot",
+    "quality_desc": "O'simliklarimiz sog'lom bo'lishini ta'minlash uchun g'amxo'rlik va e'tibor bilan yetishtiriladi.",
+    "care_title": "O'simlik parvarishi",
+    "care_desc": "O'simliklaringiz rivojlanishiga yordam berish uchun batafsil parvarish bo'yicha ko'rsatmalar beramiz.",
+    "delivery_title": "Tez yetkazib berish",
+    "delivery_desc": "O'simliklaringiz xavfsiz va tez eshigingizga yetib borishini ta'minlaymiz.",
+    "service_title": "A'lo xizmat",
+    "service_desc": "Bizning jamoamiz sizda bo'lishi mumkin bo'lgan har qanday savol yoki tashvishingizga yordam berishga tayyor."
+  },
+  "Gallery": {
+    "title": "Bizning galereyamiz"
+  },
+  "Testimonials": {
+    "title": "Biz haqimizda nima deyishadi",
+    "test_1": "Sifatli gullar va o'simliklar uchun ushbu veb-saytni juda tavsiya qilaman. Zo'r narxlar, o'z vaqtida yetkazib berish va a'lo darajadagi mijozlarga xizmat ko'rsatish.",
+    "test_2": "Zo'r xizmat, chiroyli gullar, o'z vaqtida yetkazib berish. Juda tavsiya qilaman.",
+    "test_3": "Ushbu veb-saytdan sotib olganimdan juda xursandman, o'simliklar sog'lom va o'z vaqtida yetib keldi."
+  },
+  "Newsletter": {
+    "title": "Aksiya va boshqa qiziqarli narsalar uchun elektron pochtangizni kiriting",
+    "placeholder": "Emailingizni kiriting",
+    "submit": "Yuborish"
+  },
+  "Blog": {
+    "title": "O'qish uchun qiziqarli blog",
+    "read_more": "Ko'proq o'qish",
+    "blog_1_title": "Yashillik muhiti bilan ko'proq unumdorlik.",
+    "blog_1_excerpt": "Yashillik muhiti ish joyidagi unumdorlikni oshirishi mumkin. Tadqiqotlar shuni ko'rsatadiki, o'simliklar...",
+    "blog_2_title": "Xonangizdagi o'simliklarning afzalliklari.",
+    "blog_2_excerpt": "O'simliklar havo sifatini yaxshilashi va stress darajasini kamaytirishi mumkin. Mana eng yaxshi o'simliklardan ba'zilari...",
+    "blog_3_title": "Boshlovchilar uchun havaskorlar maslahati.",
+    "blog_3_excerpt": "Bog'dorchilikni boshlash qiyin bo'lishi mumkin. Mana sizga yordam beradigan ba'zi maslahatlar..."
+  },
+  "Footer": {
+    "desc": "Biz ijtimoiy tarmoqlarimiz va boshqalar yordamida uyingizni bezash uchun orzuingizdagi o'simlikni topishga yordam beramiz.",
+    "about": "Haqida",
+    "company": "Kompaniya",
+    "support": "Yordam",
+    "rights": "© 2026 PlanT. Barcha huquqlar himoyalangan."
+  }
+}
